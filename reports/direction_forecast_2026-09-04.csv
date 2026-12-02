@@ -1,0 +1,25 @@
+﻿Saat,D+1 PTF (TL),KGÜP (MWh),Yük (MWh),Arz-Talep Farkı,Ort. Sıcaklık,Rüzgar (100m),P(YAL),Tahmin Yönü,Piyasa Aksiyonu / Sinyal,Gerçekleşen,Doğruluk
+00:00,"3,499.0","41,508","42,702","-1,194",23.2°C,27.2 m/s,40.1%,YAT (FAZLA),🔽 YAT (Fazla Enerji Eğilimi),DENGE,⚖️ DENGE
+01:00,"3,189.6","39,444","40,691","-1,247",22.6°C,26.6 m/s,34.9%,YAT (FAZLA),🔽 YAT (Fazla Enerji Eğilimi),YAL,❌ YANLIŞ
+02:00,"2,300.0","37,975","39,152","-1,177",22.1°C,24.0 m/s,24.2%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+03:00,"2,471.0","36,897","38,072","-1,175",21.8°C,23.3 m/s,22.1%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+04:00,"2,475.0","35,941","37,135","-1,194",21.3°C,24.3 m/s,20.6%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+05:00,"2,400.0","35,939","36,950","-1,011",21.0°C,24.6 m/s,18.2%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+06:00,"2,560.9","35,560","37,615","-2,055",20.6°C,24.4 m/s,24.7%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+07:00,"1,999.0","37,300","40,229","-2,929",20.5°C,25.0 m/s,24.0%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+08:00,"3,000.0","43,415","46,529","-3,114",22.3°C,25.9 m/s,58.0%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAL,✅ DOĞRU
+09:00,"2,974.4","46,982","50,043","-3,061",24.0°C,20.6 m/s,66.5%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAL,✅ DOĞRU
+10:00,"2,499.0","48,517","51,319","-2,802",25.9°C,24.5 m/s,60.1%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAL,✅ DOĞRU
+11:00,"2,305.0","49,810","52,289","-2,479",27.2°C,27.9 m/s,54.9%,YAT (FAZLA),⚖️ NÖTR (Denge Yakın),YAL,❌ YANLIŞ
+12:00,"1,500.0","48,771","51,092","-2,321",28.4°C,28.1 m/s,42.0%,YAT (FAZLA),🔽 YAT (Fazla Enerji Eğilimi),YAL,❌ YANLIŞ
+13:00,"1,700.0","49,294","51,706","-2,412",29.1°C,29.2 m/s,29.0%,YAT (FAZLA),🟢 GÜÇLÜ YAT (Yüksek Fazlalık),YAT,✅ DOĞRU
+14:00,"2,858.6","51,573","52,865","-1,292",29.5°C,27.9 m/s,53.4%,YAT (FAZLA),⚖️ NÖTR (Denge Yakın),YAL,❌ YANLIŞ
+15:00,"3,664.0","51,765","52,338",-573,30.1°C,25.9 m/s,59.8%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAT,❌ YANLIŞ
+16:00,"3,471.6","51,096","51,621",-525,29.2°C,25.7 m/s,58.3%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAT,❌ YANLIŞ
+17:00,"3,394.5","50,226","50,872",-646,28.6°C,25.7 m/s,68.5%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),YAL,✅ DOĞRU
+18:00,"3,383.4","48,607","50,098","-1,491",27.7°C,25.4 m/s,75.4%,YAL (AÇIK),🔴 GÜÇLÜ YAL (Yüksek Açık Riski),YAL,✅ DOĞRU
+19:00,"3,972.0","49,155","50,328","-1,173",26.7°C,24.9 m/s,89.3%,YAL (AÇIK),🔴 GÜÇLÜ YAL (Yüksek Açık Riski),YAL,✅ DOĞRU
+20:00,"3,995.0","49,038","49,948",-910,25.6°C,24.5 m/s,83.0%,YAL (AÇIK),🔴 GÜÇLÜ YAL (Yüksek Açık Riski),YAL,✅ DOĞRU
+21:00,"3,739.6","47,202","48,455","-1,253",25.3°C,23.9 m/s,72.9%,YAL (AÇIK),🔴 GÜÇLÜ YAL (Yüksek Açık Riski),YAL,✅ DOĞRU
+22:00,"3,197.0","45,245","46,479","-1,234",24.3°C,29.2 m/s,64.4%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),DENGE,⚖️ DENGE
+23:00,"3,306.0","43,262","44,245",-983,23.6°C,29.0 m/s,56.5%,YAL (AÇIK),🔼 YAL (Açık Eğilimli),DENGE,⚖️ DENGE
