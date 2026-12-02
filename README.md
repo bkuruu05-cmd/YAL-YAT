@@ -44,8 +44,8 @@ Evaluated chronologically on unseen 2026 data with monthly walk-forward retraini
 | Naive Persistence (`D-1` same hour) | 6,287 | 0.5260 | 0.5212 | 0.4882 |
 | Always Predict `YAL` (Majority) | 6,287 | 0.5000 | 0.5196 | 0.5301 |
 | `v2` HGB Unweighted [monthly, weather + repair] | 6,287 | **0.7180** | **0.6626** | 0.4962 |
-| `v2` HGB `|spread|`-weighted [monthly, no weather] | 6,287 | 0.5360 | 0.5293 | 0.6400 |
-| **`v2` HGB `|spread|`-weighted [monthly, weather + repair]`** | **6,287** | **0.5591** | **0.5451** | **0.6559** |
+| `v2` HGB \|spread\|-weighted [monthly, no weather] | 6,287 | 0.5360 | 0.5293 | 0.6400 |
+| **`v2` HGB \|spread\|-weighted [monthly, weather + repair]`** | **6,287** | **0.5591** | **0.5451** | **0.6559** |
 
 > **Key Takeaway:** Weighting by `|SMF − PTF|` intentionally trades off unweighted AUC (`0.718 → 0.559`) to focus capacity on high-cost hours, lifting `SpreadW-Acc` from `0.473` (`v1`) and `0.530` (always-YAL baseline) to **`0.656`**. Probabilities are uncalibrated due to sample weighting (`Brier = 0.290`), so the live engine outputs discrete `YAL` / `YAT` directions only.
 
@@ -73,7 +73,7 @@ To run live data downloads or daily 17:00 predictions with your own account:
 
 ### 1. Install Dependencies
 ```bash
-git clone https://github.com/bkuruu05/YAL-YAT.git
+git clone https://github.com/bkuruu05-cmd/YAL-YAT.git
 cd YAL-YAT
 pip install -r requirements.txt
 ```
